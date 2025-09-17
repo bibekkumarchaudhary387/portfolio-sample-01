@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bibek - Electrical Engineer</title>
     <link rel="stylesheet" href="style.css">
+    <!--Link different emoji-->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
+    <!--Navigation start here-->
     <nav class="navbar">
         <div class="nav-container">
             <div class="logo">
@@ -30,7 +32,8 @@
             </ul>
         </div>
     </nav>
-
+    <!--Navigation end here-->
+    <!--Home page start here-->
     <section id="home" class="hero">
         <div class="electric-wires"></div>
         <div class="hero-content">
@@ -43,7 +46,8 @@
             <div class="circuit-animation"></div>
         </div>
     </section>
-
+    <!--Home page end here-->
+    <!--About section start here-->
     <section id="about" class="about">
         <div class="container">
             <h2>About Me</h2>
@@ -68,7 +72,8 @@
             </div>
         </div>
     </section>
-
+    <!--About section end here-->
+    <!--Project section start here-->
     <section id="projects" class="projects">
         <div class="container">
             <h2>Projects</h2>
@@ -109,7 +114,8 @@
             </div>
         </div>
     </section>
-
+    <!--Peoject section end here-->
+    <!--Work experince section start here-->
     <section id="experience" class="experience">
         <div class="container">
             <h2>Work Experience</h2>
@@ -141,7 +147,8 @@
             </div>
         </div>
     </section>
-
+    <!--Work experience end here-->
+    <!--Certfication section start here-->
     <section id="certificates" class="certificates">
         <div class="container">
             <h2>Certifications</h2>
@@ -150,24 +157,34 @@
                     <i class="fab fa-react"></i>
                     <h3>React Developer Certification</h3>
                     <p>Advanced React Development and Hooks</p>
-                    <span class="cert-year">2023</span>
+                    <div class="cert-actions">
+                        <span class="cert-year">2023</span>
+                        <button class="view-btn" onclick="openCertModal('assets/certificate/react.png')">View</button>
+                    </div>
                 </div>
                 <div class="cert-card">
                     <i class="fab fa-js-square"></i>
                     <h3>JavaScript ES6+ Certification</h3>
                     <p>Modern JavaScript and Web APIs</p>
-                    <span class="cert-year">2022</span>
+                    <div class="cert-actions">
+                        <span class="cert-year">2022</span>
+                        <button class="view-btn" onclick="openCertModal('assets/certificate/javascript.png')">View</button>
+                    </div>
                 </div>
                 <div class="cert-card">
                     <i class="fas fa-mobile-alt"></i>
                     <h3>Responsive Web Design</h3>
                     <p>Mobile-First Development Certification</p>
-                    <span class="cert-year">2021</span>
+                    <div class="cert-actions">
+                        <span class="cert-year">2021</span>
+                        <button class="view-btn" onclick="openCertModal('assets/certificate/responsive_design.png')">View</button>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
-
+    <!--Certification section end here-->
+    <!--Get in touch section start here-->
     <section id="contact" class="contact">
         <div class="container">
             <h2>Get In Touch</h2>
@@ -194,6 +211,16 @@
             </div>
         </div>
     </section>
+    <!--Get in touch section end here-->
+    <!--footer section start here-->
+
+    <!-- Certificate Modal -->
+    <div id="certModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCertModal()">&times;</span>
+            <img id="certImage" src="" alt="Certificate">
+        </div>
+    </div>
 
     <footer class="footer">
         <div class="container">
@@ -203,6 +230,7 @@
             </div>
         </div>
     </footer>
+    <!--footer section end here-->
 
     <script src="script.js"></script>
 </body>

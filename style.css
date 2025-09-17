@@ -1,9 +1,10 @@
+/*universal css*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
+/*whole body*/
 body {
     font-family: 'Arial', sans-serif;
     background: #0a0a0a;
@@ -39,7 +40,7 @@ body {
     padding: 0 20px;
     position: relative;
 }
-
+/*head logo*/
 .logo {
     display: flex;
     align-items: center;
@@ -49,7 +50,7 @@ body {
     position: relative;
     z-index: 1001;
 }
-
+/*main logo animation*/
 .logo-circuit {
     position: absolute;
     left: -10px;
@@ -61,14 +62,13 @@ body {
     border-radius: 5px;
     animation: pulse 2s infinite;
 }
-
 .logo i {
     margin: 0 10px;
     font-size: 1.8rem;
     filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.5));
     animation: spark 3s infinite;
 }
-
+/*navigation bar*/
 .hamburger {
     display: none;
     flex-direction: column;
@@ -160,7 +160,7 @@ body {
     50% { filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.8)); }
 }
 
-/* Hero Section */
+/* Home Section */
 .hero {
     height: 100vh;
     display: flex;
@@ -608,12 +608,78 @@ h2 {
     margin-bottom: 1rem;
 }
 
+.cert-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
 .cert-year {
     background: #00d4ff;
     color: #000;
     padding: 0.3rem 1rem;
     border-radius: 15px;
     font-weight: bold;
+}
+
+.view-btn {
+    background: #333;
+    color: #00d4ff;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    border: 1px solid #00d4ff;
+    cursor: pointer;
+}
+
+.view-btn:hover {
+    background: #00d4ff;
+    color: #000;
+    transform: translateY(-2px);
+}
+
+/* Certificate Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+    position: relative;
+    margin: 5% auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 800px;
+    text-align: center;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    color: #00d4ff;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #ffffff;
+}
+
+#certImage {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
 }
 
 /* Contact Section */

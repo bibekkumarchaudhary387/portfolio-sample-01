@@ -82,3 +82,24 @@ document.addEventListener('click', (e) => {
         navMenu.classList.remove('active');
     }
 });
+
+// Certificate Modal Functions
+function openCertModal(imageSrc) {
+    const modal = document.getElementById('certModal');
+    const certImage = document.getElementById('certImage');
+    certImage.src = imageSrc;
+    modal.style.display = 'block';
+}
+
+function closeCertModal() {
+    const modal = document.getElementById('certModal');
+    modal.style.display = 'none';
+}
+
+// Close modal when clicking outside
+window.onclick = function(event) {
+    const modal = document.getElementById('certModal');
+    if (event.target === modal) {
+        modal.style.display = 'none';
+    }
+}
